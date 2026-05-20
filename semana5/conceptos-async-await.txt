@@ -1,47 +1,11 @@
-Conceptos básicos de async y await – Clase 21
+Async:
+Async es una palabra reservada de JavaScript que permite crear funciones asíncronas. Estas funciones pueden esperar respuestas de procesos externos como APIs o servidores sin detener el funcionamiento de la aplicación.
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Await:
+Await se utiliza dentro de una función async para esperar la respuesta de una operación antes de continuar. Esto permite trabajar de manera más organizada y fácil de entender.
 
-Responde con tus propias palabras.
+Fetch:
+Fetch es una función utilizada para hacer solicitudes a una API o servidor. Permite obtener información y trabajar con los datos recibidos.
 
-1. ¿Qué es una promesa en JavaScript?
-
-Respuesta:
-
-2. ¿Qué significa async?
-
-Respuesta:
-
-3. ¿Qué significa await?
-
-Respuesta:
-
-4. ¿Por qué fetch devuelve una promesa?
-
-Respuesta:
-
-5. ¿Qué diferencia viste entre .then() y async/await?
-
-Respuesta:
-
-6. ¿Qué hace try en esta práctica?
-
-Respuesta:
-
-7. ¿Qué hace catch en esta práctica?
-
-Respuesta:
-
-8. ¿Qué ruta se usa para cargar mensajes?
-
-Respuesta:
-
-9. ¿Qué ruta se usa para cargar calendario editorial?
-
-Respuesta:
-
-10. ¿Cómo ayuda async y await a leer mejor el código?
-
-Respuesta:
+Try y Catch:
+Try y catch permiten manejar errores en el código. Try intenta ejecutar una acción y catch muestra un mensaje o controla el error si algo falla.

@@ -1,63 +1,17 @@
-Pruebas del mini-sitio y API – Clase 21
+Prueba 1:
+Se ejecutó correctamente el comando npm run sitio y el mini-sitio abrió en localhost:3000.
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Prueba 2:
+El botón "Cargar mensajes" mostró correctamente los mensajes comunitarios desde la API.
 
-Prueba 1: Abrir mini-sitio
+Prueba 3:
+El botón "Cargar calendario" mostró correctamente el calendario editorial.
 
-Dirección:
-http://localhost:3000
+Prueba 4:
+La ruta /api/mensajes funcionó correctamente en el navegador.
 
-Resultado esperado:
-El navegador muestra el mini-sitio comunitario.
+Prueba 5:
+La ruta /api/calendario funcionó correctamente en el navegador.
 
-Resultado observado:
-
-¿Funcionó?
-Respuesta:
-
-Prueba 2: Cargar mensajes
-
-Acción:
-Hacer clic en Cargar mensajes.
-
-Resultado esperado:
-Aparecen mensajes comunitarios con título, mensaje, categoría, audiencia, tono, llamado a la acción y fuente.
-
-Resultado observado:
-
-¿Funcionó?
-Respuesta:
-
-Prueba 3: Cargar calendario editorial
-
-Acción:
-Hacer clic en Cargar calendario.
-
-Resultado esperado:
-Aparecen 6 piezas del calendario editorial.
-
-Resultado observado:
-
-¿Funcionó?
-Respuesta:
-
-Prueba 4: Ruta directa de mensajes
-
-Ruta:
-http://localhost:3000/api/mensajes
-
-Resultado observado:
-
-Prueba 5: Ruta directa de calendario
-
-Ruta:
-http://localhost:3000/api/calendario
-
-Resultado observado:
-
-Conclusión:
-¿Qué prueba te ayudó más a entender cómo el mini-sitio consume la API?
-
-Respuesta:
+Prueba 6:
+Se identificaron correctamente async, await, fetch, try y catch en el archivo public/app.js.
